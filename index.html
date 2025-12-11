@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Perguntas • Sistema de Segurança</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="overlay"></div>
+
+<div id="start-screen" class="scanlines">
+    <h1 class="title glitch">PAINEL DE SEGURANÇA</h1>
+
+    <label>Identificação do Operador:</label>
+    <input type="text" id="playerName" placeholder="Seu nome">
+
+    <label>Nível de Acesso:</label>
+    <select id="level">
+        <option value="facil">Acesso 1</option>
+        <option value="medio">Acesso 2</option>
+        <option value="dificil">Acesso 3</option>
+    </select>
+
+    <button id="startBtn" class="btn neon">INICIAR PROTOCOLO</button>
+</div>
+
+<div id="game-screen" class="hidden scanlines">
+    <div id="top-bar">
+        <span id="score">PONTOS: 0</span>
+        <span id="timer">TEMPO: 300s</span>
+    </div>
+
+    <h2 id="question" class="terminal-text"></h2>
+
+    <div id="answers"></div>
+</div>
+
+<div id="end-screen" class="hidden scanlines">
+    <h1 class="title glitch">PROTOCOLO ENCERRADO</h1>
+    <p id="finalMsg"></p>
+    <button id="restartBtn" class="btn neon">REINICIAR</button>
+</div>
+
+<!-- Sons -->
+<audio id="correctSound" src="correct.mp3"></audio>
+<audio id="wrongSound" src="error.mp3"></audio>
+<audio id="beep" src="beep.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
